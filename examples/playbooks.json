@@ -1,0 +1,13 @@
+[
+ {"id": "always", "sort": 1, "title": "Rules for every task", "asks": "Anything about jobs or outreach",
+  "steps": "1. Run portal.py today, then read the playbook for the task.\n2. Before contacting anyone run portal.py check.\n3. Use only facts from job-search/profile/PROFILE.md.\n4. Send only with the shared senders: they record each message before the click.\n5. Record every reply and decision in the portal.",
+  "approval": "Show the messages and wait for a yes before anything is sent.", "lessons": "Never claim experience that is not in the profile."},
+ {"id": "linkedin-outreach", "sort": 2, "title": "LinkedIn messages", "asks": "message founders, reach out on LinkedIn", "skill": "linkedin-automation/li_batch.js",
+  "steps": "1. Pick 1st-degree connections who have not been contacted.\n2. Research each company first. A headline alone is not enough.\n3. Write from job-search/template.md with a line about their company.\n4. Show the messages and get approval.\n5. Write queue.json, run with --dry on 2, then send.\n6. Report who was sent, skipped or uncertain.",
+  "limits": "The daily limit in the account, 10 to start. Stop on any LinkedIn security check.", "approval": "The user approves each batch."},
+ {"id": "email-outreach", "sort": 3, "title": "Cold email", "asks": "email founders or HR", "skill": "job-search/outreach/send_email.js",
+  "steps": "1. Use only published or verified addresses.\n2. Run portal.py check for each.\n3. Write emails.json, run with --dry, then send after approval.",
+  "approval": "The user approves each batch."},
+ {"id": "follow-ups", "sort": 4, "title": "Follow-ups", "asks": "who has not replied",
+  "steps": "1. portal.py today lists who is due.\n2. Draft a short follow-up and show it.\n3. Send with reply.js. Stop after two follow-ups.", "approval": "The user approves every reply."}
+]

@@ -1,0 +1,19 @@
+# personal data: never commit
+*.db
+*.db-*
+portal/backup/
+.files.lock
+job-search/profile/PROFILE.md
+job-search/resumes/
+job-search/tracker/
+job-search/outreach/*
+!job-search/outreach/send_email.js
+linkedin-automation/data/
+*.pdf
+*.xlsx
+*.csv
+*.log
+*.png
+.env
+node_modules/
+__pycache__/

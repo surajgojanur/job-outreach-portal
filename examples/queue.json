@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "jane-example",
+    "name": "Jane Example",
+    "url": "https://www.linkedin.com/in/jane-example/",
+    "company": "Example Co",
+    "resume": "resumes/resume.pdf",
+    "msg": "Hi Jane, saw Example Co builds ... Would love to talk."
+  }
+]
